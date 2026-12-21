@@ -1,4 +1,4 @@
-# Systeminfo och Recon-skript för Linux
+# Systeminfo och Recon-skript för Linux version 1.0
 
 Detta är ett bash-skript som jag har skirvit för att snabbt och smidigt samla in och presentera grundläggande system- och nätverksinformation på användarnes Linux-system.
 
@@ -24,4 +24,8 @@ Rapporten kommer innehålla de följande infomration:
 1. Gör skriptet körbart (detta behövs bara göras första gången): **chmod +x script.sh**
 2. Kör skriptet: **./script.sh**
 
+Här visas en skärmdump på hur det ser ut när skriptet körs i terminalen:
 
+![Skärmdump av systeminfo-skriptet](dump.png)
+---
+Skapat av **Ferdinand Florell**
