@@ -71,7 +71,7 @@ echo ""
 
 #hämtar data för standardgateway (Router) 
 echo "Standardgateway (Router)"
-ip r | grep defualt
+ip r | grep default
 echo ""
 
 #hämtar publika IP-adressen
