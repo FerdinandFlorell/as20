@@ -18,3 +18,10 @@ Rapporten kommer innehålla de följande infomration:
   * Hämtar standardgateway/router.
   * Hämtar enhetens publika IP-adress.
   * Listar aktiva lyssnande nätverksportar och anslutningar.
+
+## Hur kör jag skriptet?
+
+1. Gör skriptet körbart (detta behövs bara göras första gången): **chmod +x script.sh**
+2. Kör skriptet: **./script.sh**
+
+
