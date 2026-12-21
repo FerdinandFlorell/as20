@@ -4,7 +4,7 @@ Detta är ett bash-skript som jag har skirvit för att snabbt och smidigt samla 
 
 ## Vad gör skriptet?
 
-När skriptet körs så rensas terminalfönstret och en tidsstämplad rapport presenteras och genereras vid namnet "data.txt"
+När skriptet körs så rensas terminalfönstret och sedan presenterar en tidsstämplad rapport.
 
 Rapporten kommer innehålla de följande infomration:
 
