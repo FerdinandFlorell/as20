@@ -66,3 +66,15 @@ På en CPU tar ett fullständigt genomsök av `10^11` kandidater cirka 20–25 m
 
 ---
 Skapat av **Ferdinand Florell**
+
+
+
+## Resultat
+
+![PWNED - alla 10 hashes knäckta](pwned.png)
+
+PWNED! Alla 10 knäckta på ~7 minuter. 11 siffror? Bedårande. 💅
+
+
+
+
