@@ -73,7 +73,7 @@ Skapat av **Ferdinand Florell**
 
 ![PWNED - alla 10 hashes knäckta](pwned.png)
 
-PWNED. All 10 cracked in ~7 minutes. 11 digits? Adorable. 💅
+PWNED! Alla 10 knäckta på ~7 minuter. 11 siffror? Bedårande. 💅
 
 
 
