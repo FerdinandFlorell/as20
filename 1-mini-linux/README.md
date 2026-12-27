@@ -8,6 +8,10 @@ När skriptet körs så rensas terminalfönstret och sedan presenterar en tidsst
 
 Rapporten kommer innehålla de följande infomration:
 
+* **Användare och behörigheter:**
+  * Visar vilken användare som kör skriptet (`$USER`).
+  * Visar användarens UID, GID och grupper (`id`), t.ex. `sudo`-medlemskap.
+  * Listar konton med inloggningsshell (`grep 'sh$' /etc/passwd`) — alltså konton som kan logga in, till skillnad från tjänstekonton med `nologin`.
 * **System och Kärna:** Visar kärnversion, värdnamn och systemarkitektur.
 * **Processor (CPU):** Listar detaljerad information om datorns processor.
 * **RAM-minne:** Visar det totala, använt och ledigt minne samt swap-utrymme i ett lättläst format.
@@ -16,7 +20,7 @@ Rapporten kommer innehålla de följande infomration:
 * **Nätverksinformation:**
   * Nätverksgränssnitt och lokala IP-adresser.
   * Hämtar standardgateway/router.
-  * Hämtar enhetens publika IP-adress.
+  * Hämtar enhetens publika IP-adress (med 10 sekunders timeout; om anropet misslyckas visas ett tydligt meddelande istället för ett tomt fält).
   * Listar aktiva lyssnande nätverksportar och anslutningar.
 
 ## Hur kör jag skriptet?

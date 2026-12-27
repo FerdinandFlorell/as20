@@ -20,6 +20,15 @@ echo "========================================"
 echo ""
 echo ""
 
+#hämtar data för nuvarande användare, grupper och konton med inloggningsshell
+echo "========================================"
+echo "Användare och behörigheter"
+echo "========================================"
+echo "Nuvarande användare: $USER"
+id
+grep 'sh$' /etc/passwd
+echo ""
+
 #hämtar kärversion, Värdenamn och Aritektur data
 echo "========================================"
 echo "Kärnversion, Värdenamn och Arkitektur"
@@ -74,9 +83,9 @@ echo "Standardgateway (Router)"
 ip r | grep default
 echo ""
 
-#hämtar publika IP-adressen
+#hämtar publika IP-adressen (med timeout och felhantering för offline-läge)
 echo "Publik IP-adress"
-curl -s ifconfig.me
+curl -fsS --max-time 10 ifconfig.me || echo "(kunde inte hämta publik IP-adress)"
 echo ""
 echo ""
 
