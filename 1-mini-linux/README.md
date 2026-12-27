@@ -30,6 +30,6 @@ Rapporten kommer innehålla de följande infomration:
 
 Här visas en skärmdump på hur det ser ut när skriptet körs i terminalen:
 
-![Skärmdump av systeminfo-skriptet](dump.png)
+![Skärmdump av systeminfo-skriptet](dump.png?v=2)
 ---
 Skapat av **Ferdinand Florell**
